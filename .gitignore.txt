@@ -1,0 +1,25 @@
+# Godot-specific ignores
+.import/
+.export/
+mono_crash.*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Logs
+*.log
+
+# Build outputs
+/bin/
+/obj/
+/build/
+/dist/
+/exports/
